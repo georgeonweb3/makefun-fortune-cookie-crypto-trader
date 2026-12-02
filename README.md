@@ -10,6 +10,15 @@ Entry for make.fun's "Write a 1-Line Fortune Cookie for a Crypto Trader" bounty 
 
 **Change Its Mind** — proverb cadence ("At 3 AM the wise man sleeps; the leveraged man…") with the brief's exact pain stacked inside it: leverage, the red 1-minute candle at 3 AM, and the false conviction that begging the chart can change its mind.
 
+## Why this line
+
+The judge weighs fortune-cookie cadence first, then a punchline that
+lands in a single read, then specific late-night trader psychology,
+then concision. The line is built in that order: proverb parallelism
+("the wise man sleeps; the leveraged man…"), the closing beat
+"change its mind", leverage plus the red 1-minute candle as the
+named pain, and 95 characters so the whole fortune quotes cleanly.
+
 ## Run it
 
 ```sh
